@@ -1,0 +1,6 @@
+selection_reason,image_id,source,condition_label,operation,delta_mean_gray,delta_std_gray,delta_dynamic_range,delta_entropy,delta_edge_ratio
+largest_brightness_gain,LOL_LOW_10,LOL,underexposed,gamma+contrast_stretch,132.14057916666667,52.19051430364048,223.0,2.517843246459961,0.182375
+largest_contrast_gain,SICE_07,SICE,underexposed,gamma+contrast_stretch,67.06127172603898,67.89210751549928,236.0,0.3872358798980713,0.03313245271973132
+largest_edge_density_gain,LOL_LOW_12,LOL,underexposed,gamma+contrast_stretch,119.59246250000001,51.59844017950583,214.0,2.6942644119262695,0.35760000000000003
+brightness_reduction_case,LCV_06,derived,synthetic_low_contrast,contrast_stretch,-17.552237500000018,42.235256873979,171.0,0.6356873512268066,0.06435833333333334
+unchanged_control,SICE_08,SICE,overexposed,identity,0.0,0.0,0.0,0.0,0.0
