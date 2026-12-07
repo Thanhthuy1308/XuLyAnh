@@ -16,7 +16,7 @@ export default function Header() {
         <Tab component={RouterLink} to="/" label="Giới thiệu" /><Tab component={RouterLink} to="/studio" label="Phân tích ảnh" />
       </Tabs>
       <Box sx={{ flex: 1 }} />
-      <Button component="a" href="https://github.com/Thanhthuy1308/XLA" target="_blank" rel="noreferrer" variant="outlined" aria-label="GitHub"
+      <Button component="a" href="https://github.com/Thanhthuy1308/BTLXLA" target="_blank" rel="noreferrer" variant="outlined" aria-label="GitHub"
         endIcon={<Box component="svg" aria-hidden="true" viewBox="0 0 24 24" sx={{ width: 16, height: 16, fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round" }}><path d="M14 3h7v7" /><path d="M10 14 21 3" /><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5" /></Box>}
         sx={{ color: tone.onSurface, borderColor: tone.onSurface, minWidth: { xs: 44, sm: 64 }, px: { xs: 1.25, sm: 2.75 }, "& .MuiButton-endIcon": { ml: { xs: 0, sm: 1 } }, "&:hover": { borderColor: tone.onSurface, bgcolor: "#f8f9fa" } }}>
         <Box component="span" sx={{ display: { xs: "none", sm: "inline" } }}>GitHub</Box>

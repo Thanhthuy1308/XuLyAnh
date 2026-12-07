@@ -84,7 +84,7 @@ python scripts/build_web_samples.py
 
 ## Deployment
 
-Giao diện được đăng lên **GitHub Pages** (`https://thanhthuy1308.github.io/XLA/`),
+Giao diện được đăng lên **GitHub Pages** (`https://thanhthuy1308.github.io/XuLyAnh/`),
 còn server phân tích (Flask + OpenCV) chạy trên **Render** (gói miễn phí) bằng
 `Dockerfile` ở thư mục gốc. Cả hai tự triển khai lại khi có thay đổi được merge vào
 `main`:
